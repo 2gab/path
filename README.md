@@ -34,7 +34,6 @@ the language the whole path is written in — every book, course, doc, and paper
 2. vocabulary — English Vocabulary in Use, McCarthy & O'Dell, Cambridge (book) — structured core vocab by level. the same series has targeted books for the usual pain points: Phrasal Verbs in Use · Collocations in Use · Idioms in Use
 3. input (receptive — listen & read to understand) — content you'd enjoy anyway, in English: movies, series, games, YouTube, Twitch on what you love. compelling beats educational — you absorb more from a show you can't stop watching than from any lesson. English audio + English subtitles, as much as you can
 4. speaking (productive — produce the language) — AI voice chat (ChatGPT / Claude voice, or Speak, built for speaking) — unlimited conversation and pronunciation feedback, any time, zero pressure
-   the one gap: AI adapts to your mistakes, real people don't — if you ever need to perform with humans, add one real channel then
 5. writing (productive — produce text) — writing in English isn't the same as writing well. clarity as a craft: The Elements of Style (Strunk & White) or On Writing Well (Zinsser); then write real things and get AI feedback on the drafts
 
 the structure: grammar + vocabulary (the blocks) → input (receive) → speaking & writing (produce) — each step earns the next
