@@ -12,14 +12,6 @@
 
 pick an area. build the thing at the end. that's the whole method.
 
-## the key
-
-- **levels** — set your own per area: ○ learning · ◐ solid · ● deep
-- **order** — resources top to bottom, the sequence i'd repeat; each phase builds on the one before (hardware can run in parallel once you have c and electronics)
-- **✓** — mark what you actually did
-- **built →** — many areas carry a build-it-yourself project in the steps (NAND2Tetris, Build Your Own Lisp…); link what you made. a build that runs beats any certificate
-- **the rule** — the build is the test. if you can make it, you learned it.
-
 ## the map
 
 - **phase 0 · foundations** — english · math · physics
